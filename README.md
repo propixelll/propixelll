@@ -1,6 +1,9 @@
 # 👋 Elena Grigoryeva
 ### Lead Product Designer | SaaS & B2B | Design Systems | AI workflows
 
+## 🧠 Focus
+SaaS • B2B • AI-powered products • Design systems
+
 Product Designer with 7+ years of experience in product design and 11+ years in branding and visual communications.
 
 I design complex, high-load digital products and scalable design systems for SaaS, CRM, web, and mobile platforms.
